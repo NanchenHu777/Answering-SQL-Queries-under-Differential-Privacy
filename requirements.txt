@@ -1,0 +1,10 @@
+pytest>=6.0.0
+sqlparse>=0.4.0
+duckdb>=1.0.0
+
+# LP 求解器（二选一，LPSolver 会自动选择可用的后端）
+# 1) HiGHS：开源、无规模限制，推荐默认使用
+numpy>=1.24
+scipy>=1.10
+# 2) CPLEX：可选商业后端；Community Edition 限制 LP 规模 ≤ 1000 变量 / 1000 约束
+#    CPLEX Python API 需单独安装（IBM ILOG CPLEX Optimization Studio）
